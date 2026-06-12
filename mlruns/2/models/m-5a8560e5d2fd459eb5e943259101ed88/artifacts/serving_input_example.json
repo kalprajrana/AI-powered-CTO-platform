@@ -1,0 +1,66 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "Age",
+      "Sex",
+      "Job",
+      "Housing",
+      "Saving accounts",
+      "Checking account",
+      "Credit amount",
+      "Duration"
+    ],
+    "data": [
+      [
+        29,
+        "male",
+        2,
+        "own",
+        "moderate",
+        "moderate",
+        1437,
+        9
+      ],
+      [
+        38,
+        "female",
+        3,
+        "free",
+        "little",
+        "moderate",
+        12976,
+        18
+      ],
+      [
+        38,
+        "female",
+        2,
+        "own",
+        null,
+        null,
+        1240,
+        12
+      ],
+      [
+        40,
+        "male",
+        1,
+        "own",
+        "little",
+        "little",
+        3939,
+        11
+      ],
+      [
+        27,
+        "male",
+        2,
+        "own",
+        "rich",
+        null,
+        5804,
+        24
+      ]
+    ]
+  }
+}
